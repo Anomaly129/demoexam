@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Форма</title>
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h5>Квесты тут</h5>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Первая страница</a></li>
+                <li><a class="active" aria-current="page" href="./form.html">Форма</a></li>
+                <li><a href="./shop.html">сувенирная продукция</a></li>
+                <li><a href="./program.html">Я и моя образовательная программа</a></li>
+            </ul>
+        </nav>
+
+        <!-- начало уникального содержания страницы -->
+        <main>
+            <h5>Обратная связь по квесту</h5>
+
+            <form action="https://www.bing.com/search" target="_blank">
+                <!-- Скрытое поле: поисковый запрос для Bing, пользователю не виден -->
+                <input type="hidden" name="q" value="search">
+
+                <label>Имя
+                    <input type="text" name="var_01" value="01" placeholder="Напишите ваше имя">
+                </label>
+                <label>Возраст
+                    <input type="number" name="var_02" value="02" placeholder="Сколько вам лет?">
+                </label>
+
+                <label>Почта
+                    <!-- type="email": браузер проверяет формат адреса -->
+                    <input type="email" autocomplete="email">
+                </label>
+                <label>Пароль
+                    <!-- type="password": вводимые символы скрыты -->
+                    <input type="password" autocomplete="current-password">
+                </label>
+                <label>Город
+                    <input type="text">
+                </label>
+                <label>Программа квеста
+                    <!-- Выпадающий список; selected — пункт, выбранный по умолчанию -->
+                    <select>
+                        <option selected>Театр теней</option>
+                        <option>Злой дед Мороз</option>
+                         <option>Побег из тюрьмы</option>
+                    </select>
+                </label>
+
+                <label>Вам понравилось?</label>
+                   <label></label> <input type="radio" name="recommend">да</label>
+                 <label><input type="radio" name="notreccomend" checked>нет</label>
+
+                <label>Вы уверены?<input type="checkbox"> Точно</label>
+
+                <button type="submit">Отправить</button>
+            </form>
+        </main>
+
+    <!-- ПОДВАЛ САЙТА (одинаков на всех страницах) -->
+            <footer class="card card-footer">
+                <div class="card-body">
+                    <p>Квесты-тут!2026</p>
+                </div>
+            </footer>
+    </div>
+</body>
+
+</html>
